@@ -2,6 +2,7 @@ import servicesData from '../../data/services.json';
 import officialsData from '../../data/officials.json';
 import demographicsData from '../../data/demographics.json';
 import barangaysData from '../../data/barangays.json';
+import healthData from '../../data/health-facilities.json';
 import { hotlines } from '../data/hotlines';
 
 interface Service {
@@ -115,6 +116,12 @@ function formatHotlines(): string {
     .join('\n');
 }
 
+function formatHealthFacilities(): string {
+  return healthData.facilities
+    .map((f) => `${f.name} (${f.type}), in Barangay ${f.barangay}`)
+    .join('\n');
+}
+
 // Site pages worth pointing residents to when relevant. Kept small and
 // static — these are the top-level sections, not every route in the app.
 const SITE_PAGES = [
@@ -168,6 +175,9 @@ ${formatDemographics()}
 
 ## Barangays (19 total)
 ${formatBarangays()}
+
+## Health Facilities (partial list: never say a facility is the only one)
+${formatHealthFacilities()}
 
 ## Emergency Hotlines
 ${formatHotlines()}
