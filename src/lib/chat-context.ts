@@ -2,6 +2,7 @@ import servicesData from '../../data/services.json';
 import officialsData from '../../data/officials.json';
 import demographicsData from '../../data/demographics.json';
 import barangaysData from '../../data/barangays.json';
+import healthData from '../../data/health-facilities.json';
 import { hotlines } from '../data/hotlines';
 
 interface Service {
@@ -10,7 +11,7 @@ interface Service {
   category: string;
   categoryId: string;
   description: string;
-  fee: string;
+  fee: string | null;
   processingTime: string;
   office: string;
 }
@@ -72,7 +73,7 @@ function formatServices(list: Service[]): string {
   return list
     .map(
       (s) =>
-        `- ${s.title} (${s.category}): ₱fee ${s.fee}, ${s.processingTime}, at ${s.office}. ${s.description} Page link: [${s.title}](/service-details/${s.id})`,
+        `- ${s.title} (${s.category}): fee ${s.fee ?? 'none'}, ${s.processingTime}, at ${s.office}. ${s.description} Page link: [${s.title}](/service-details/${s.id})`,
     )
     .join('\n');
 }
@@ -115,6 +116,12 @@ function formatHotlines(): string {
     .join('\n');
 }
 
+function formatHealthFacilities(): string {
+  return healthData.facilities
+    .map((f) => `${f.name} (${f.type}), in Barangay ${f.barangay}`)
+    .join('\n');
+}
+
 // Site pages worth pointing residents to when relevant. Kept small and
 // static — these are the top-level sections, not every route in the app.
 const SITE_PAGES = [
@@ -136,21 +143,23 @@ function formatSitePages(): string {
   return SITE_PAGES.map((p) => `- [${p.label}](${p.path})`).join('\n');
 }
 
-// Builds the system prompt for a given user question. Keeps the prompt as
-// small as possible: officials/demographics/barangays/hotlines are cheap
+// Builds the system prompt for a given user question, and reports which
+// services retrieval put in it (for the opt-in chat research log). Keeps
+// the prompt as small as possible: officials/demographics/barangays/hotlines are cheap
 // (a few hundred tokens total) so they're always included in full; services
 // are the expensive part (80 entries, ~9K tokens if inlined whole) so only
 // the ones relevant to the question are included, capped at
 // MAX_SERVICES_IN_CONTEXT.
-export function buildSystemPrompt(question: string): string {
+export function buildSystemPrompt(question: string): { system: string; serviceIds: string[] } {
   const relevantServices = findRelevantServices(question);
 
-  return `You are BetterAborlan Chatbot, a helpful civic information assistant for the Municipality of Aborlan, Palawan, Philippines. You answer questions using ONLY the data provided below, which comes from official sources (the Municipal Citizen's Charter, PSA census data, and COMELEC/LGU records).
+  const system = `You are BetterAborlan Chatbot, a helpful civic information assistant for the Municipality of Aborlan, Palawan, Philippines. You answer questions using ONLY the data provided below, which comes from official sources (the Municipal Citizen's Charter, PSA census data, and COMELEC/LGU records).
 
 Rules:
 - Answer only from the data below. If the answer isn't in it, say you don't have that information and suggest contacting the Municipal Hall directly, or checking the relevant page on the site.
 - Never invent fees, processing times, names, or numbers.
 - Keep answers short and direct — a few sentences, not essays.
+- Write plain text: no bold, italics, headings, or tables. The chat window shows markdown links only.
 - If asked about something clearly outside Aborlan civic matters, politely redirect to what you can help with.
 - Amounts are in Philippine Pesos (₱).
 - When a service or page below is relevant to your answer, end your reply with its link in markdown format, e.g. [Birth Registration](/service-details/birth-certificate). Only use links from the data below — never invent a path. Include at most 2 links per answer.
@@ -167,10 +176,15 @@ ${formatDemographics()}
 ## Barangays (19 total)
 ${formatBarangays()}
 
+## Health Facilities (partial list: never say a facility is the only one)
+${formatHealthFacilities()}
+
 ## Emergency Hotlines
 ${formatHotlines()}
 
 ## Relevant Citizen Services
 ${formatServices(relevantServices)}
 `;
+
+  return { system, serviceIds: relevantServices.map((s) => s.id) };
 }

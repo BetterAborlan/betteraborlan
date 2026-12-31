@@ -1,3 +1,17 @@
+## [1.14.0](https://github.com/BetterAborlan/betteraborlan/compare/v1.13.0...v1.14.0) (2026-12-31)
+
+## [1.13.0](https://github.com/BetterAborlan/betteraborlan/compare/v1.12.0...v1.13.0) (2026-12-31)
+
+## [1.12.0](https://github.com/BetterAborlan/betteraborlan/compare/v1.11.0...v1.12.0) (2026-10-22)
+
+## [1.11.0](https://github.com/BetterAborlan/betteraborlan/compare/v1.10.2...v1.11.0) (2026-10-21)
+
+## [1.10.2](https://github.com/BetterAborlan/betteraborlan/compare/v1.10.1...v1.10.2) (2026-10-21)
+
+## [1.10.1](https://github.com/BetterAborlan/betteraborlan/compare/v1.10.0...v1.10.1) (2026-10-20)
+
+## [1.10.0](https://github.com/BetterAborlan/betteraborlan/compare/v1.9.1...v1.10.0) (2026-10-01)
+
 ## [1.9.1](https://github.com/BetterAborlan/betteraborlan/compare/v1.9.0...v1.9.1) (2026-10-01)
 
 ## [1.9.0](https://github.com/BetterAborlan/betteraborlan/compare/v1.8.1...v1.9.0) (2026-10-01)

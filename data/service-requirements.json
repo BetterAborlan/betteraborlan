@@ -1,0 +1,357 @@
+{
+  "source": "Aborlan Citizen's Charter 2025, 1st revision",
+  "source_url": "https://aborlanpalawan.gov.ph/wp-content/uploads/2025/04/Citizens-Charter-2025-1st-revision.pdf",
+  "services": {
+    "birth-certificate": [
+      "Parents' marriage contract, if married",
+      "For unmarried parents: their birth certificates and IDs, and both signatures if the child is to be acknowledged",
+      "Signature of a parent",
+      "Attendant's certification",
+      "Information sheet",
+      "Late registration also needs: PSA negative certification of birth, documents showing name, date and place of birth, affidavit of two disinterested persons, barangay residency certificate, National ID, 2x2 photo, and two documents showing the parents' identity"
+    ],
+    "marriage-certificate": [
+      "Signed Certificate of Marriage",
+      "Application for Marriage License and the Marriage License",
+      "Solemnizing officer's authority to solemnize",
+      "Notarized request for the solemnizing officer",
+      "Late registration also needs: PSA negative certification of marriage, sworn statement and valid ID, affidavit of two disinterested persons"
+    ],
+    "death-certificate": [
+      "Information sheet",
+      "Birth or marriage certificate of the deceased",
+      "Signature of the nearest kin",
+      "Late registration also needs: PSA negative certification of death, barangay certification, affidavit of two disinterested persons"
+    ],
+    "mayors-clearance": [
+      "Original Police Clearance issued within the past 6 months",
+      "Official receipt"
+    ],
+    "mayors-certification": [
+      "Request for certification, or a copy of the material to be posted",
+      "Supporting documents (for a business or project: from the Licensing Office, DTI, PCSD or similar)",
+      "Official receipt from the Treasurer's Office"
+    ],
+    "property-ownership-certification": [
+      "Accomplished request form",
+      "One valid ID",
+      "Tax clearance or updated receipt for the current year's Real Property Tax (Memo 404, s. 2023)",
+      "If needed: copies of the land title, contract or Certificate of Occupancy",
+      "For a representative: the owner's authorization letter with copies of both IDs, or a Special Power of Attorney with both IDs"
+    ],
+    "certification-of-improvement": [
+      "Accomplished request form",
+      "One valid ID",
+      "Tax clearance or updated receipt for the current year's Real Property Tax (Memo 404, s. 2023)",
+      "For a representative: the owner's authorization letter with copies of both IDs, or a Special Power of Attorney with both IDs"
+    ],
+    "land-tax-verification-slip": [
+      "Accomplished request form",
+      "One valid ID",
+      "Tax clearance or updated receipt for the current year's Real Property Tax (Memo 404, s. 2023)",
+      "For a representative: the owner's authorization letter with copies of both IDs, or a Special Power of Attorney with both IDs"
+    ],
+    "certified-copy-tax-declaration": [
+      "Accomplished request form",
+      "One valid ID",
+      "Tax clearance or updated receipt for the current year's Real Property Tax (Memo 404, s. 2023)",
+      "If needed: land title, Real Property Tax receipt, waiver of rights, certification of alienable and disposable land",
+      "For a representative: the owner's authorization letter with copies of both IDs, or a Special Power of Attorney with both IDs"
+    ],
+    "certified-copy-tax-map": [
+      "Accomplished request form",
+      "One valid ID",
+      "Tax clearance or updated receipt for the current year's Real Property Tax (Memo 404, s. 2023)",
+      "If needed: land title, approved subdivision plan",
+      "For a representative: the owner's authorization letter with copies of both IDs, or a Special Power of Attorney with both IDs"
+    ],
+    "certified-copy-encumbrances": [
+      "Accomplished request form",
+      "One valid ID",
+      "Tax clearance or updated receipt for the current year's Real Property Tax (Memo 404, s. 2023)",
+      "For a representative: the owner's authorization letter with copies of both IDs, or a Special Power of Attorney with both IDs"
+    ],
+    "assessors-certification": [
+      "Accomplished request form",
+      "One valid ID",
+      "Tax clearance or updated receipt for the current year's Real Property Tax (Memo 404, s. 2023)",
+      "For a representative: the owner's authorization letter with copies of both IDs, or a Special Power of Attorney with both IDs"
+    ],
+    "request-copies-official-documents": [
+      "Letter to the Municipal Vice Mayor naming the documents needed and their purpose"
+    ],
+    "certificate-no-pending-case": [
+      "Oath of Office",
+      "Barangay Clearance",
+      "Payment of fees"
+    ],
+    "business-permit-new": [
+      "Proof of business registration (DTI, SEC or CDA), for new applicants",
+      "Contract of lease, if renting (e.g. market vendors)",
+      "Occupancy Permit, or an affidavit from the Engineering Office, for new applicants with a structure",
+      "Barangay Clearance",
+      "Community Tax Certificate (cedula) or corporate equivalent",
+      "Certificate of Compliance and Standards Compliance Certificate (liquid fuel and LPG)",
+      "Department of Tourism accreditation (hotels and resorts)",
+      "Landholdings certificate, if applicable",
+      "Health Certificate and Sanitary Permit",
+      "Fire Safety Inspection Certificate (FSIC)",
+      "Municipal Agriculturist's Clearance (agriculture-related businesses)",
+      "For renewal: income tax returns and audited financial statements",
+      "Real Property Tax Clearance, if applicable"
+    ],
+    "business-permit-renewal": [
+      "Proof of business registration (DTI, SEC or CDA), for new applicants",
+      "Contract of lease, if renting (e.g. market vendors)",
+      "Occupancy Permit, or an affidavit from the Engineering Office, for new applicants with a structure",
+      "Barangay Clearance",
+      "Community Tax Certificate (cedula) or corporate equivalent",
+      "Certificate of Compliance and Standards Compliance Certificate (liquid fuel and LPG)",
+      "Department of Tourism accreditation (hotels and resorts)",
+      "Landholdings certificate, if applicable",
+      "Health Certificate and Sanitary Permit",
+      "Fire Safety Inspection Certificate (FSIC)",
+      "Municipal Agriculturist's Clearance (agriculture-related businesses)",
+      "For renewal: income tax returns and audited financial statements",
+      "Real Property Tax Clearance, if applicable"
+    ],
+    "tricycle-operators-permit": [
+      "TODA Clearance",
+      "Barangay Clearance",
+      "Police Clearance",
+      "Medical health certificate",
+      "Signature of applicant",
+      "Parking fee"
+    ],
+    "real-property-tax": [
+      "Any one of: a previous official receipt, the updated Tax Declaration, the land title (original or copy), or a Land Tax Verification Slip if the property is delinquent"
+    ],
+    "cedula": [
+      "Filled-out information slip"
+    ],
+    "senior-citizen-id": [
+      "Registration form",
+      "Proof of age (birth certificate, passport or valid ID)",
+      "Two 1x1 photos",
+      "For a lost ID: also an Affidavit of Loss"
+    ],
+    "pwd-id": [
+      "Application form",
+      "Two 1x1 photos",
+      "Copy of voter's ID or certification, or old PWD ID",
+      "Medical Certificate or Certificate of Disability",
+      "Social Case Study Report"
+    ],
+    "pwd-purchase-booklet": [
+      "Valid PWD ID"
+    ],
+    "medical-financial-assistance": [
+      "Personal letter request (original)",
+      "Latest cedula (copy)",
+      "Valid ID (copy)",
+      "Barangay Certificate of Indigency (original)",
+      "General Intake Sheet from MSWD",
+      "Medical assistance: hospital bill or prescription of the patient",
+      "Burial assistance: death certificate"
+    ],
+    "widc-services": [
+      "Personal interview and intake sheet",
+      "For assistance: Barangay Certificate of Indigency",
+      "Medical certificate, police report or barangay certification",
+      "Copy of valid ID",
+      "Cedula",
+      "Social Case Study Report"
+    ],
+    "provision-of-women-services": [
+      "Women ID: registration form, barangay certification, 1x1 photo",
+      "Financial assistance: personal letter, barangay certification, medical certificate, Social Case Study Report, copy of valid ID, cedula"
+    ],
+    "cicl-child-youth-assistance": [
+      "Personal interview and intake sheet",
+      "For assistance: Barangay Certificate of Indigency",
+      "Medical certificate, police report or other proof",
+      "Copy of valid ID",
+      "Social Case Study Report"
+    ],
+    "solo-parent-program": [
+      "Registration form",
+      "Barangay Certification of Solo Parent",
+      "1x1 photos",
+      "Birth certificates of children below 18 (older with a Certificate of Incapacity)",
+      "Voter's ID or any valid ID",
+      "If applicable: notarized solo parent affidavit, death certificate of spouse, certificate of employment, detention or incapacity, or court order"
+    ],
+    "pre-marriage-counselling-mswd": [],
+    "medical-consultation": [],
+    "birthing-home-admission": [],
+    "birthing-home-discharge": [],
+    "maternal-health-care": [
+      "Home Based Maternal Record or Mother and Baby Book"
+    ],
+    "immunization-services": [
+      "Mother and Baby Book"
+    ],
+    "family-planning-services": [],
+    "dental-services": [
+      "Individual Treatment Record"
+    ],
+    "minor-surgical-emergency-treatment": [],
+    "sanitary-permit-health-certificate": [
+      "Receipt from business permit payment, stool, urine and sputum exams, cedula and ID picture",
+      "Tricycle drivers: sputum exam",
+      "Food handlers: sputum exam, Hepatitis B test (HBsAg) and fecalysis"
+    ],
+    "national-tb-program": [
+      "Laboratory result"
+    ],
+    "mho-birth-death-certificate": [],
+    "animal-bite-treatment": [],
+    "health-medical-certificate": [],
+    "laboratory-examination": [],
+    "drugs-medicines": [],
+    "pre-marriage-counseling-seminar": [],
+    "nutrition-diet-consultation": [
+      "Diet prescription or referral from the Municipal Health Officer"
+    ],
+    "bns-report-submission": [],
+    "dietary-micronutrient-supplementation": [],
+    "building-permit": [
+      "Application forms (building, electrical, plumbing, sanitary, etc.)",
+      "Barangay Clearance for building construction and Barangay Certificate",
+      "Three copies of the land title, Tax Declaration and latest tax receipt",
+      "If not the lot owner: also a notarized lease contract or Deed of Absolute Sale",
+      "Five sets of survey and design plans, specifications and estimates, signed and sealed by licensed professionals",
+      "Structural and soil analysis (except single detached dwellings up to 20 sq m)",
+      "Zoning Clearance",
+      "Official receipt",
+      "Fire Safety Evaluation Clearance (FSEC)"
+    ],
+    "occupancy-permit": [
+      "Application form from the Engineering Office",
+      "Certificate of Completion",
+      "Construction logbook",
+      "As-built plans",
+      "Official receipt",
+      "Fire Safety Inspection Certificate (FSIC)",
+      "Copy of approved Building Permit and Electrical Permit"
+    ],
+    "zoning-clearance": [
+      "Zoning Clearance application form",
+      "Tax Declaration or proof of ownership or authority to use the property",
+      "Location map",
+      "Lot plan or site development plan, if applicable",
+      "Barangay Clearance, if applicable",
+      "Zoning Clearance fee"
+    ],
+    "project-brief-feasibility-study": [
+      "Project included in the approved Annual Investment Plan",
+      "Draft project proposal or feasibility study"
+    ],
+    "mpmc-project-inspection-report": [
+      "Contract of Agreement",
+      "Notice of Award",
+      "Notice to Proceed",
+      "Approved plan",
+      "Approved Program of Work with detailed estimate (and as bid)",
+      "Bill of Quantity",
+      "S-Curve"
+    ],
+    "water-new-connection": [
+      "Government ID",
+      "Application forms",
+      "Barangay Certificate"
+    ],
+    "water-billing": [
+      "Water bill, or previous bill and official receipt"
+    ],
+    "water-disconnection": [],
+    "water-reconnection": [
+      "Job order",
+      "Unpaid bill and Notice of Disconnection"
+    ],
+    "tractor-services": [
+      "Tractor request form"
+    ],
+    "auxiliary-invoice-services": [],
+    "marine-enterprise-certificate": [
+      "Barangay certification",
+      "Cedula",
+      "BFARMC certification"
+    ],
+    "boat-registration": [
+      "Cedula",
+      "Barangay certification and official receipt",
+      "BFARMC certification"
+    ],
+    "fruit-tree-cutting-permit": [
+      "Barangay certification",
+      "Copy of Tax Declaration",
+      "Proof of location and ownership, with a photo of the tree",
+      "Official receipt"
+    ],
+    "coconut-transport-permit": [
+      "Barangay certification",
+      "Official receipt"
+    ],
+    "palay-nfa-selling-certificate": [
+      "Barangay certification"
+    ],
+    "livestock-shipping-health-certificate": [
+      "Barangay certification",
+      "Mayor's Permit"
+    ],
+    "rsbsa-registration": [
+      "2x2 ID picture",
+      "Barangay certification",
+      "Copy of land title and Tax Declaration",
+      "Copy of valid ID"
+    ],
+    "disaster-preparedness": [
+      "Request form"
+    ],
+    "barangay-drrm-technical-assistance": [
+      "Request form",
+      "Approved DRRM Plan"
+    ],
+    "flood-control-mitigation": [
+      "Request form"
+    ],
+    "disaster-response": [
+      "Request form, or call the Operations Center: 0977-810-0007 (Globe), 0912-120-2000 (Smart)"
+    ],
+    "hazardous-tree-pruning": [
+      "Pruning request form"
+    ],
+    "drrmo-certification": [
+      "Request form"
+    ],
+    "waste-collection-schedule": [],
+    "environmental-impact-validation": [
+      "Sangguniang Bayan endorsement",
+      "Projects in PCSD-covered categories also need an ECAN zoning certification or clearance, an environmental assessment report and local endorsements, depending on the category. Ask MENRO which applies."
+    ],
+    "chainsaw-registration": [
+      "Proof of ownership (sales invoice, deed of sale or barangay captain's certificate)",
+      "Community Tax Certificate",
+      "Registration fee"
+    ],
+    "dot-accreditation-assistance": [
+      "Valid Mayor's or Business Permit (original and photocopy)",
+      "Comprehensive General Liability Insurance, at least PHP 500,000"
+    ],
+    "guest-assistance": [],
+    "tourist-arrival-data": [
+      "Tourlista portal account or arrival data",
+      "Account registration form"
+    ],
+    "sports-training-request": [
+      "Personal letter request"
+    ],
+    "sports-equipment-request": [
+      "Request form"
+    ],
+    "sports-services": [
+      "Approved letter request"
+    ]
+  }
+}
