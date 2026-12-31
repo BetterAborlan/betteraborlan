@@ -234,6 +234,9 @@ const translations: Record<string, Record<string, string>> = {
 
     // Service detail page
     'service-details-heading': 'What you need to know',
+    'service-details-requirements': 'Requirements',
+    'service-details-no-requirements': "The Citizen's Charter lists no documents to bring.",
+    'service-details-source': 'Source:',
     'service-details-responsible-office': 'Responsible office',
     'service-details-unsourced-1':
       "Fee, processing time, and office details haven't been sourced from the official Aborlan LGU or its Citizen's Charter yet — check",
@@ -612,6 +615,9 @@ const translations: Record<string, Record<string, string>> = {
 
     // Service detail page
     'service-details-heading': 'Ang kailangan mong malaman',
+    'service-details-requirements': 'Mga Kailangan',
+    'service-details-no-requirements': "Walang dokumentong hinihingi ayon sa Citizen's Charter.",
+    'service-details-source': 'Pinagmulan:',
     'service-details-responsible-office': 'Responsableng Tanggapan',
     'service-details-unsourced-1':
       'Ang bayad, oras ng pagproseso, at detalye ng tanggapan ay hindi pa nakukuha mula sa opisyal na LGU ng Aborlan o sa Citizen’s Charter nito — tingnan ang',

@@ -3,6 +3,11 @@
 import Link from 'next/link';
 import { useLanguage } from '@/contexts/LanguageContext';
 import type { ServiceCategory } from '@/data/serviceCategories';
+import requirementsData from '@data/service-requirements.json';
+
+// An empty list means the Charter asks for nothing; a missing id means we
+// haven't sourced that service yet.
+const requirements: Record<string, string[] | undefined> = requirementsData.services;
 
 interface Service {
   id: string;
@@ -26,6 +31,7 @@ export default function DetailContent({
   // null (meaning free), so only office being null means the Charter didn't
   // cover this service.
   const isUnsourced = svc.office == null;
+  const needed = requirements[svc.id];
 
   return (
     <section className="portal-section">
@@ -62,6 +68,27 @@ export default function DetailContent({
             <p style={{ fontSize: '0.875rem', color: 'var(--color-kapwa-text-support)' }}>
               {t('service-details-unsourced-1')} <Link href="/contact">{t('nav-contact')}</Link>{' '}
               {t('service-details-unsourced-2')}
+            </p>
+          )}
+        </div>
+
+        <div className="surface-card" style={{ padding: 24, marginTop: 24 }}>
+          <h3 style={{ marginTop: 0 }}>{t('service-details-requirements')}</h3>
+          {!needed && <p>{t('gov-pending-verification')}</p>}
+          {needed?.length === 0 && <p>{t('service-details-no-requirements')}</p>}
+          {needed && needed.length > 0 && (
+            <ul style={{ listStyle: 'disc', paddingLeft: 20 }}>
+              {needed.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          )}
+          {needed && (
+            <p style={{ fontSize: '0.875rem', color: 'var(--color-kapwa-text-support)' }}>
+              {t('service-details-source')}{' '}
+              <a href={requirementsData.source_url} target="_blank" rel="noopener noreferrer">
+                {requirementsData.source}
+              </a>
             </p>
           )}
         </div>
