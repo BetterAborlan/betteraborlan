@@ -18,7 +18,7 @@ from mathutils import Euler, Vector
 OUT = Path(__file__).resolve().parents[1] / "public/assets/models/hero-scene.bin"
 
 # Material ids, matched by the palette in HeroScene.tsx.
-FAR_RIDGE, NEAR_RIDGE, PADDY_DARK, PADDY_LIGHT, RIVER, SUN = range(6)
+FAR_RIDGE, NEAR_RIDGE, PADDY_DARK, PADDY_LIGHT, SUN = range(5)
 
 # Toward the sun: right of the viewer, above, slightly in front.
 LIGHT = Vector((0.55, -0.45, 0.7)).normalized()
@@ -88,16 +88,6 @@ def field(name, crest_y, depth, material, segments=36):
     add_object(name, *strip([top, mid, foot]), material)
 
 
-def river(name, depth, segments=48):
-    top, bottom = [], []
-    for i in range(segments + 1):
-        x = -800 + 1600 * i / segments
-        y = 14 + 4 * (1 if (i // 6) % 2 else -1) * (1 - abs((i % 6) / 3 - 1))
-        top.append((x, y + 2.5, depth))
-        bottom.append((x, y - 2.5, depth + 4))
-    add_object(name, *strip([top, bottom]), RIVER)
-
-
 def sun(name, cx, cy, radius, depth, sides=20):
     verts = [(cx, cy, depth)]
     for i in range(sides):
@@ -156,6 +146,5 @@ ridge(
 )
 field("paddy_back", lambda x: 36 + 7 * ((x / 720) ** 2 - 0.5), -20, PADDY_DARK)
 field("paddy_mid", lambda x: 27 - 6 * ((x / 720) ** 2 - 0.5), 30, PADDY_LIGHT)
-river("river", 75)
 field("paddy_front", lambda x: 9 + 2 * ((x / 720) ** 2), 90, PADDY_DARK)
 export()

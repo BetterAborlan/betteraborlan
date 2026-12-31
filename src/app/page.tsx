@@ -62,13 +62,6 @@ export default function HomePage() {
               d="M0 136 Q360 122 720 134 T1440 130 L1440 160 L0 160 Z"
               fill="var(--ab-paddy-400)"
             />
-            <path
-              d="M0 146 Q300 138 640 146 T1440 142"
-              fill="none"
-              stroke="var(--ab-river-300)"
-              strokeWidth="4"
-              vectorEffect="non-scaling-stroke"
-            />
             <path d="M0 152 Q360 148 720 152 T1440 150 L1440 160 L0 160 Z" fill="var(--ab-paddy-600)" />
           </svg>
         </HeroScene>

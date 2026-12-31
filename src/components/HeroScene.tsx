@@ -13,7 +13,6 @@ const PALETTE: [string, number][] = [
   ['--color-kapwa-brand-700', 1], // near ridge
   ['--ab-paddy-600', 1],
   ['--ab-paddy-400', 1],
-  ['--ab-river-300', 1],
   ['--ab-gold-400', 1], // sun
 ];
 const SKY = '--color-kapwa-brand-800';
