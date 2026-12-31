@@ -1,3 +1,9 @@
+## [1.14.1](https://github.com/BetterAborlan/betteraborlan/compare/v1.14.0...v1.14.1) (2026-12-31)
+
+### Bug Fixes
+
+* **release:** pin conventionalcommits preset to v9 ([ef77bce](https://github.com/BetterAborlan/betteraborlan/commit/ef77bce7128388aeeb5a258dad77574f8e811632))
+
 ## [1.14.0](https://github.com/BetterAborlan/betteraborlan/compare/v1.13.0...v1.14.0) (2026-12-31)
 
 ## [1.13.0](https://github.com/BetterAborlan/betteraborlan/compare/v1.12.0...v1.13.0) (2026-12-31)
