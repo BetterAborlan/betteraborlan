@@ -39,14 +39,6 @@
   --ab-forest-900: #0c250f;
   --ab-river-300: #8fc8f8;
 
-  /* Three-colour band (gold / indigo / paddy) used as a civic signature
-     on the top bar, section headings and footer. */
-  --ab-band: linear-gradient(
-    90deg,
-    var(--ab-gold-400) 0 33.33%,
-    var(--color-kapwa-brand-600) 33.33% 66.66%,
-    var(--ab-paddy-400) 66.66% 100%
-  );
   --ab-font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
 
   /* Legacy style.css tokens, kept in step with the new palette */
@@ -320,12 +312,6 @@ h3,
   background: var(--color-kapwa-neutral-50);
   border-bottom: 1px solid var(--color-kapwa-border-weak);
   font-size: 0.8125rem;
-}
-.topbar::before {
-  content: '';
-  display: block;
-  height: 4px;
-  background: var(--ab-band);
 }
 .topbar-inner {
   display: flex;
@@ -623,6 +609,16 @@ h3,
   z-index: 0;
   pointer-events: none;
 }
+.portal-hero-scene {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  /* 220 scene units, of which the flat landscape used 160. */
+  height: 220px;
+  z-index: 0;
+  pointer-events: none;
+}
 .portal-hero-eyebrow {
   display: inline-flex;
   align-items: center;
@@ -664,17 +660,17 @@ h3,
   position: absolute;
   left: 50%;
   bottom: -128px;
-  transform: translateX(-50%);
+  transform: translateX(-50%) perspective(900px)
+    rotateY(calc(var(--look-x, 0) * 14deg)) rotateX(calc(var(--look-y, 0) * 8deg));
   display: block;
   height: 115%;
   width: auto;
   max-width: 100%;
   opacity: 0.95;
   filter: drop-shadow(0 12px 32px rgba(0, 0, 0, 0.35));
-  transition: transform 0.3s ease, opacity 0.3s ease;
+  transition: opacity 0.3s ease;
 }
 .portal-hero-visual img:hover {
-  transform: translateX(-50%) scale(1.05) translateY(-6px);
   opacity: 1;
 }
 .portal-hero-text h1 {
@@ -786,15 +782,6 @@ h3,
   font-weight: 800;
   color: var(--color-kapwa-brand-950);
   margin: 0 0 10px;
-}
-.portal-section-header h2::after {
-  content: '';
-  display: block;
-  width: 72px;
-  height: 4px;
-  margin: 14px auto 0;
-  border-radius: 4px;
-  background: var(--ab-band);
 }
 .portal-section-header p {
   color: var(--color-kapwa-text-support);
@@ -1662,20 +1649,6 @@ h3,
   color: var(--color-kapwa-brand-200);
   padding: 44px 0 0;
 }
-.footer-v2::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: var(--ab-band);
-}
-/* The gold directory banner already sits right above on the homepage;
-   the band's gold third would just merge into it. */
-main:has(> .directory-banner:last-child) + .footer-v2::before {
-  display: none;
-}
 .footer-v2-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1fr;
@@ -2043,6 +2016,9 @@ main:has(> .directory-banner:last-child) + .footer-v2::before {
   }
   .portal-hero-landscape {
     height: 96px;
+  }
+  .portal-hero-scene {
+    height: 132px;
   }
   .barangay-stats-table th,
   .barangay-stats-table td {
